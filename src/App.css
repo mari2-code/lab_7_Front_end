@@ -1,0 +1,124 @@
+:root {
+  --border: #d9d9d9;
+  --text: #111;
+  --muted: #555;
+  --bg: #f7f7f7;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.app {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px 16px 60px;
+}
+
+.header { padding: 12px 0 18px; }
+
+.pageTitle { margin: 0; font-size: 28px; }
+
+.pageSubtitle { margin: 8px 0 0; color: var(--muted); }
+
+.main { display: grid; gap: 18px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.sectionTitle { margin: 0 0 12px; font-size: 20px; }
+
+.content { display: grid; gap: 12px; }
+
+.profileName { margin: 0 0 8px; }
+
+.profileText { margin: 0 0 10px; line-height: 1.4; }
+
+.subTitle { margin: 10px 0 6px; }
+
+.list { margin: 0 0 10px; padding-left: 18px; }
+
+.imageBlock {
+  margin-top: 12px;
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+}
+
+.cityImage {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  display: block;
+}
+
+.imageCaption { color: var(--muted); font-size: 14px; }
+
+.lab4Block { border-top: 1px dashed var(--border); padding-top: 14px; }
+
+.lab4Note {
+  background: #fafafa;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+  line-height: 1.35;
+}
+
+.miniList { margin: 8px 0 0; padding-left: 18px; }
+
+.clickList { margin: 0; padding-left: 18px; }
+
+.lab4-item {
+  cursor: pointer;
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin: 6px 0;
+  border: 1px solid transparent;
+  user-select: none;
+}
+
+.lab4-item:hover { border-color: var(--border); }
+
+.goodsGrid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  align-items: start;
+}
+
+.goodsCard {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+}
+
+.goodsImage {
+  width: 170px;
+  height: 170px;
+  object-fit: contain;
+}
+
+.goodsTitle {
+  margin: 0;
+  color: #1976d2;
+  text-decoration: underline;
+  font-size: 18px;
+}
+
+.goodsPrice { margin: 0; color: var(--muted); font-size: 14px; }
