@@ -1,5 +1,7 @@
 {
   "name": "lab7-react",
+  "homepage": "https://mari2-code.github.io/lab_7_Front_end",
+
   "version": "0.1.0",
   "private": true,
   "dependencies": {
