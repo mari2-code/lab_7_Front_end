@@ -11,7 +11,12 @@ function ImageBlock() {
       >
         <img
           className="cityImage"
-          src="/stambul.jpg"
+          <img
+          className="cityImage"
+          src={process.env.PUBLIC_URL + "/stambul.jpg"}
+          alt="Фото мого улюбленого міста Стамбул"
+/>
+
           alt="Фото мого улюбленого міста Стамбул"
         />
       </a>
@@ -23,3 +28,4 @@ function ImageBlock() {
 }
 
 export default ImageBlock;
+
